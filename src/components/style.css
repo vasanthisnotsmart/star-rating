@@ -1,0 +1,11 @@
+.active {
+  color: gold;
+  fill: gold;
+ 
+}
+
+.inactive {
+  color: gray;
+  fill: gray;
+  
+}
